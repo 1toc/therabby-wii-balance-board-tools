@@ -18,6 +18,7 @@ Wii Balance Boardを、荷重・バランス・身体操作を扱う臨床向け
 | [Weight Shift Trainer](apps/Weight-Shift-Trainer/) | CONTROL / 重心移動の練習 | v1.0 β |
 | [Balance Controller](apps/Balance-Controller/) | APPLICATION / 重心移動によるデバイス操作 | v1.0 β |
 | [Session Log & Report](apps/Session-Log-Report/) | INTERPRET / 可視化・比較・記録 | v1.0 β |
+| [Balance Maze](apps/Balance-Maze/) | GAME / 荷重移動による4方向迷路ゲーム | v0.4.1 |
 
 ## Session Data
 
